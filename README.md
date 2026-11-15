@@ -15,6 +15,10 @@ Little Places — это pet-проект для изучения full-stack р�
 - **Frontend**: React (в разработке)
 - **Карты**: Leaflet + OpenStreetMap (в разработке)
 
+## Запуск main
+
+uvicorn main:app --reload
+
 ## Статус
 
 В активной разработке
