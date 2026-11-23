@@ -2,5 +2,5 @@ from dotenv import load_dotenv
 from sqlalchemy import create_engine
 import os
 
-load_dotenv("backend/.env")
+load_dotenv("../.env")
 engine = create_engine(os.getenv("database_url"))
