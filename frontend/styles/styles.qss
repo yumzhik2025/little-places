@@ -1,0 +1,55 @@
+QWidget {
+    background-color: #FBCDDA;
+}
+
+QPushButton {
+    background-color: #D2386C;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+QPushButton:hover {
+    background-color: #D2386C;
+}
+
+QLabel {
+    color: #D2386C;
+    font-size: 16px;
+    font-family: "Georgia";
+    font-weight: bold;
+}
+
+QGroupBox {
+    color: #D2386C;
+    font-size: 16px;
+    font-family: "Georgia";
+    font-weight: bold;
+    border: 2px solid #D2386C;
+    border-radius: 10px;
+    margin-top: 12px;
+    padding: 15px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    padding: 0 8px;
+}
+
+QLineEdit, QTextEdit, QComboBox, QDoubleSpinBox {
+    color: #D2386C;
+    font-size: 14px;
+    font-family: "Georgia";
+
+    border: 1px solid #E89AB5;
+    border-radius: 6px;
+    padding: 6px;
+    background-color: #FFF5F8;
+}
+
+QLineEdit:focus, QTextEdit:focus,
+QComboBox:focus, QDoubleSpinBox:focus {
+    border: 2px solid #D2386C;
+}
