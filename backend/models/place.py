@@ -9,7 +9,7 @@ class Place(Base):
     description = Column(Text, nullable=True)
     address = Column(String(255), nullable=True)
     latitude = Column(Float, nullable=True)
-    longtitude = Column(Float, nullable=True)
+    longitude = Column(Float, nullable=True)
     category_id = Column(Integer, ForeignKey("categories.category_id"), nullable=False)
 
 
