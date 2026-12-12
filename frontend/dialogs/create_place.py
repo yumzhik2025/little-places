@@ -7,7 +7,6 @@ from PySide6.QtWidgets import (
     QDoubleSpinBox,
     QComboBox,
     QPushButton,
-    QHBoxLayout,
     QLabel,
     QGroupBox
 )
