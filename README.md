@@ -10,7 +10,7 @@ Little Places — это pet-проект для изучения full-stack р�
 
 ## Технологии
 
-- **Backend**: Python + FastAPI
+- **Backend**: Python + PySide6
 - **База данных**: PostgreSQL (в разработке)
 - **Frontend**: React (в разработке)
 - **Карты**: Leaflet + OpenStreetMap (в разработке)
